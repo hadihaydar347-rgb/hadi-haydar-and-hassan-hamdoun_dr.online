@@ -3,8 +3,7 @@
 
 **Dr. Online** is a responsive frontend web application built with ReactJS that connects doctors and patients. Doctors can share updates on recent medical studies for specific sicknesses, while both doctors and patients can post and discuss general disease topics together.
 
-## Live Demo
-- **Hosted URL:** *(Paste your Vercel / Netlify / GitHub Pages link here after deploying)*
+
 
 ## Features & Pages
 - **Home (`/`)**: Introduces Dr. Online, featured doctors, and core platform activities.
@@ -26,4 +25,3 @@
    git clone [https://github.com/hadihaydar347-rgb/hadi-haydar-and-hassan-hamdoun_dr.online.git](https://github.com/hadihaydar347-rgb/hadi-haydar-and-hassan-hamdoun_dr.online.git)
    ## VERCEL LINK
    https://hadi-haydar-and-hassan-hamdoun-dr-o.vercel.app
-   
