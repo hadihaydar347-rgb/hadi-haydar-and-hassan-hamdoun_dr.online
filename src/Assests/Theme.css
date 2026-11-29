@@ -1,0 +1,17 @@
+
+.App {
+  min-height: 100vh;
+  background: #fff;
+}
+
+[data-theme="dark"] body {
+  background: #111;
+}
+
+[data-theme="dark"] .App {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+[data-theme="dark"] .App img {
+  filter: invert(1) hue-rotate(180deg);
+}
